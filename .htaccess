@@ -1,0 +1,11 @@
+Options +FollowSymlinks -Indexes
+
+<FilesMatch "^(\.env(\..*)?|config\.php|composer\.(json|lock)|.*\.sql|.*\.bak)$">
+    Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteRule ^(\.git|database)(/|$) - [F,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]

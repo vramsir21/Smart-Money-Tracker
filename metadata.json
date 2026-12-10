@@ -1,6 +1,0 @@
-{
-  "name": "Smart Money Tracker - CI3 MVC Simulator",
-  "description": "Interactive simulator and code generator for a CodeIgniter 3 MVC expense tracker powered by Gemini API.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

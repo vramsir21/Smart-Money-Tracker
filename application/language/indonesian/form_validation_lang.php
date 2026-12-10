@@ -1,0 +1,32 @@
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+
+$lang['form_validation_required']		= 'Kolom {field} wajib diisi.';
+$lang['form_validation_isset']			= 'Kolom {field} harus memiliki nilai.';
+$lang['form_validation_valid_email']		= 'Kolom {field} harus berisi alamat email yang valid.';
+$lang['form_validation_valid_emails']		= 'Kolom {field} harus berisi semua alamat email yang valid.';
+$lang['form_validation_valid_url']		= 'Kolom {field} harus berisi URL yang valid.';
+$lang['form_validation_valid_ip']		= 'Kolom {field} harus berisi alamat IP yang valid.';
+$lang['form_validation_min_length']		= 'Kolom {field} minimal berisi {param} karakter.';
+$lang['form_validation_max_length']		= 'Kolom {field} maksimal berisi {param} karakter.';
+$lang['form_validation_exact_length']		= 'Kolom {field} harus berisi tepat {param} karakter.';
+$lang['form_validation_alpha']			= 'Kolom {field} hanya boleh berisi huruf.';
+$lang['form_validation_alpha_numeric']		= 'Kolom {field} hanya boleh berisi huruf dan angka.';
+$lang['form_validation_alpha_numeric_spaces']	= 'Kolom {field} hanya boleh berisi huruf, angka, dan spasi.';
+$lang['form_validation_alpha_dash']		= 'Kolom {field} hanya boleh berisi huruf, angka, garis bawah, dan tanda hubung.';
+$lang['form_validation_numeric']		= 'Kolom {field} harus berisi angka.';
+$lang['form_validation_is_numeric']		= 'Kolom {field} hanya boleh berisi angka.';
+$lang['form_validation_integer']		= 'Kolom {field} harus berisi bilangan bulat.';
+$lang['form_validation_regex_match']		= 'Kolom {field} tidak sesuai format yang diminta.';
+$lang['form_validation_matches']		= 'Kolom {field} tidak sama dengan kolom {param}.';
+$lang['form_validation_differs']		= 'Kolom {field} harus berbeda dengan kolom {param}.';
+$lang['form_validation_is_unique']		= 'Kolom {field} sudah dipakai, gunakan nilai lain.';
+$lang['form_validation_is_natural']		= 'Kolom {field} hanya boleh berisi angka.';
+$lang['form_validation_is_natural_no_zero']	= 'Kolom {field} hanya boleh berisi angka lebih besar dari nol.';
+$lang['form_validation_decimal']		= 'Kolom {field} harus berisi bilangan desimal.';
+$lang['form_validation_less_than']		= 'Kolom {field} harus lebih kecil dari {param}.';
+$lang['form_validation_less_than_equal_to']	= 'Kolom {field} harus lebih kecil atau sama dengan {param}.';
+$lang['form_validation_greater_than']		= 'Kolom {field} harus lebih besar dari {param}.';
+$lang['form_validation_greater_than_equal_to']	= 'Kolom {field} harus lebih besar atau sama dengan {param}.';
+$lang['form_validation_error_message_not_set']	= 'Terjadi kesalahan pada kolom {field}.';
+$lang['form_validation_in_list']		= 'Kolom {field} harus salah satu dari: {param}.';
