@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+database/*.sql
+tests
+node_modules
+*.log
+.DS_Store
+.vscode
