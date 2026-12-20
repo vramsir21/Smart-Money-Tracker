@@ -166,6 +166,7 @@
         </div>
         <a href="<?= base_url('transaksi'); ?>" class="btn btn-secondary btn-sm">Lihat Semua</a>
     </div>
+    <p class="mobile-scroll-hint">Geser tabel ke kiri/kanan untuk melihat seluruh kolom.</p>
     <div class="table-responsive">
         <table class="data-table datatable" data-dt-length="10">
             <thead>

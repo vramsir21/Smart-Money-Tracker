@@ -41,7 +41,7 @@
         <button type="submit" class="btn btn-primary">Tampilkan</button>
     </form>
 
-    <div class="kpi-grid" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+    <div class="kpi-grid kpi-grid-3">
         <div class="kpi-card">
             <div class="kpi-label">Total Pemasukan</div>
             <div class="kpi-value text-success"><?= format_rupiah($summary['total_pemasukan']); ?></div>
@@ -56,6 +56,7 @@
         </div>
     </div>
 
+    <p class="mobile-scroll-hint">Geser tabel ke kiri/kanan untuk melihat seluruh kolom.</p>
     <div class="table-responsive">
         <table class="data-table datatable" data-dt-length="10">
             <thead>

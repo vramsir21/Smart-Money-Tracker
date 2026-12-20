@@ -11,6 +11,8 @@
             </div>
         </div>
 
+        <p class="mobile-scroll-hint">Geser tabel ke kiri/kanan untuk melihat seluruh kolom.</p>
+        <div class="table-responsive">
         <table class="data-table">
             <tbody>
                 <tr>
@@ -69,5 +71,6 @@
                 </tr>
             </tbody>
         </table>
+        </div>
     </div>
 </div>
