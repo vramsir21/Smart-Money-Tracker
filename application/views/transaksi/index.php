@@ -68,6 +68,7 @@
         <button type="submit" class="btn btn-primary">Filter</button>
     </form>
 
+    <p class="mobile-scroll-hint">Geser tabel ke kiri/kanan untuk melihat seluruh kolom.</p>
     <div class="table-responsive">
         <table class="data-table datatable" data-dt-length="10">
             <thead>
